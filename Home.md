@@ -1,12 +1,10 @@
-- [Home]
-- [Introduction - Task]
-  - [Introduction]
-  - [Commit Rule]
-- Task Plan
-  - [Requirements]
-  - [Wireframe]
-  - [Sitemap]
-  - [FlowChart])
-  - [API Documents]
-  - [DB schema]
-  - [Architecture]
+# 과제물 소개
+
+## npm install  
+Install packages to setup app
+
+## npm start
+
+##Supported Browsers 
+
+##Result
