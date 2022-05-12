@@ -1,12 +1,12 @@
-- [Home]
+- [Home]()
 - [Introduction - Task]
-  - [Introduction]
-  - [Commit Rule]
+  - [Introduction]()
+  - [Commit Rule]()
 - Task Plan
-  - [Requirements]
-  - [Wireframe]
-  - [Sitemap]
-  - [FlowChart])
-  - [API Documents]
-  - [DB schema]
-  - [Architecture]
+  - [Requirements]()
+  - [Wireframe]()
+  - [Sitemap]()
+  - [FlowChart]()
+  - [API Documents]()
+  - [DB schema]()
+  - [Architecture]()
